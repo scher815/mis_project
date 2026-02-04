@@ -146,16 +146,21 @@
 
         .hobby-image-container {
             width: 100%;
-            height: 300px;
+            height: 500px;
             background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
             border-radius: 8px;
             overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .hobby-image-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
         }
 
         .hobby-header-content {
@@ -225,21 +230,27 @@
 
         .gallery-item {
             border-radius: 8px;
-            overflow: hidden;
-            height: 200px;
+            overflow: auto;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
             cursor: pointer;
             transition: transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--bg-light);
+            min-height: 300px;
         }
 
         .gallery-item:hover {
-            transform: scale(1.05);
+            transform: scale(1.02);
         }
 
         .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
         }
 
         /* Skills/Interests */
@@ -383,7 +394,7 @@
             <div class="hobby-section">
                 <div class="hobby-header">
                     <div class="hobby-image-container">
-                        <img src="hockey.jpg" alt="Hockey - Jersey Number 17">
+                        <img src="hockey-game.jpg" alt="Hockey Game Action - On Ice">
                     </div>
                     <div class="hobby-header-content">
                         <div class="hobby-title">
@@ -432,11 +443,8 @@
                         <div class="gallery-item">
                             <img src="hockey.jpg" alt="Hockey Action">
                         </div>
-                        <div class="gallery-item" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6); display: flex; align-items: center; justify-content: center; color: white;">
-                            <div style="text-align: center;">
-                                <i class="fas fa-hockey-puck" style="font-size: 2rem; margin-bottom: 0.5rem;"></i>
-                                <p>More hockey photos coming soon...</p>
-                            </div>
+                        <div class="gallery-item">
+                            <img src="hockey-jersey.jpg" alt="Hockey Jersey Number 2">
                         </div>
                     </div>
                 </div>
@@ -446,7 +454,7 @@
             <div class="hobby-section">
                 <div class="hobby-header">
                     <div class="hobby-image-container">
-                        <img src="computer-setup.jpg" alt="Computer Setup">
+                        <img src="gaming-setup.jpg" alt="Gaming PC Setup - Dual Monitors RGB Lighting">
                     </div>
                     <div class="hobby-header-content">
                         <div class="hobby-title">
@@ -495,11 +503,8 @@
                         <div class="gallery-item">
                             <img src="computer-setup.jpg" alt="Computer Setup">
                         </div>
-                        <div class="gallery-item" style="background: linear-gradient(135deg, #3b82f6, #0ea5e9); display: flex; align-items: center; justify-content: center; color: white;">
-                            <div style="text-align: center;">
-                                <i class="fas fa-laptop" style="font-size: 2rem; margin-bottom: 0.5rem;"></i>
-                                <p>More tech content coming soon...</p>
-                            </div>
+                        <div class="gallery-item">
+                            <img src="computer-build.jpg" alt="Gaming PC Build">
                         </div>
                     </div>
                 </div>

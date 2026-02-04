@@ -170,10 +170,30 @@
 
 /* About Section */
         .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .about-text {
             background-color: var(--bg-light);
             padding: 2rem;
             border-radius: 8px;
             line-height: 1.8;
+        }
+
+        .about-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
         }
 
         /* Hobbies Section */
@@ -241,6 +261,14 @@
                 font-size: 0.9rem;
             }
 
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image img {
+                max-width: 250px;
+            }
+
             .contact-info {
                 gap: 1rem;
             }
@@ -275,7 +303,7 @@
         <div class="header-container">
             <h1>Ullrich Scherer</h1>
             <p class="title">Economics Student at University of Minnesota Duluth</p>
-            <p>I'm a University of Minnesota Duluth economics student that is passionate about using economic theory to solve practical issues. Data analysis, market dynamics, and evidence-based decision-making are some of my scholarly interests.</p>
+            <p>Welcome to my website. I am an economics student at the University of Minnesota Duluth with a strong interest in data-driven decision-making and technology. This site showcases my skills, academic experience, and career interests for potential employers and professional opportunities.</p>
         </div>
     </header>
 
@@ -284,9 +312,14 @@
         <div class="container">
             <h2><i class="fas fa-user"></i> Professional Overview</h2>
             <div class="about-content">
-                <p>I am an economics student with a strong interest in understanding how data, markets, and technology intersect. I enjoy exploring how economic theory applies to real-world decision-making and how computers and analytical tools can be used to better understand complex systems. I am driven by curiosity, problem-solving, and continuous learning.</p>
-                <p style="margin-top: 1rem;">Beyond my professional achievements, I believe in maintaining a well-rounded life that balances career ambitions with personal interests and passions. 
-                   My hobbies keep me creative, energized, and connected to the world around me.</p>
+                <div class="about-text">
+                    <p>I am an economics student with a strong interest in understanding how data, markets, and technology intersect. I enjoy exploring how economic theory applies to real-world decision-making and how computers and analytical tools can be used to better understand complex systems. I am driven by curiosity, problem-solving, and continuous learning.</p>
+                    <p style="margin-top: 1rem;">Beyond my professional achievements, I believe in maintaining a well-rounded life that balances career ambitions with personal interests and passions. 
+                       My hobbies keep me creative, energized, and connected to the world around me.</p>
+                </div>
+                <div class="about-image">
+                    <img src="profile.jpg" alt="Ullrich Scherer - Professional Headshot">
+                </div>
             </div>
         </div>
     </section>
